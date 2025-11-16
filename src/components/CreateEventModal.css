@@ -1,0 +1,78 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #111827;
+  color: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+}
+
+.modal-content h2 {
+  margin-bottom: 16px;
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+.modal-content label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.modal-content input,
+.modal-content textarea,
+.modal-content select {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #1f2937;
+  color: white;
+}
+
+.modal-content .row {
+  display: flex;
+  gap: 10px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.modal-actions button {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-actions .btn-primary {
+  background: linear-gradient(135deg, #ff9b5a, #ff7e3d);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 0 8px rgba(255, 123, 56, 0.5);
+  transition: all 0.2s ease;
+}
+
+.modal-actions .btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(255, 123, 56, 0.8);
+}

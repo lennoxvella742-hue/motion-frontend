@@ -1,0 +1,85 @@
+/* === Motionº Design Tokens (global) === */
+:root{
+  /* brand + neutrals */
+  --bg-0:#0C1222;
+  --bg-1:#0F1B31;
+  --bg-2:#141B2A;
+  --bg-3:#1A2032;
+
+  --text-0:#EAF0F7;   /* strong */
+  --text-1:#C2C9D6;   /* secondary */
+  --muted:#92A1B7;    /* meta */
+
+  --primary:#FF8A3D;      /* CTA */
+  --primary-ink:#2A1A0F;  /* dark ink on orange */
+  --danger:#E25563;
+  --ok:#6EE7B7;
+
+  --radius-1:10px;
+  --radius-2:16px;
+  --shadow-1:0 6px 24px rgba(0,0,0,.25);
+
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-5:20px;
+  --space-6:24px;
+  --space-7:32px;
+  --space-8:40px;
+}
+
+/* Global base */
+html, body {
+  background: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-0) 100%);
+  color: var(--text-0);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Layout helper */
+.container{
+  width:100%;
+  max-width:1100px;
+  margin:0 auto;
+  padding:0 16px;
+}
+
+/* Generic “glass” card (reusable base) */
+.card{
+  background: rgba(255,255,255,0.045);
+  border: 1px solid rgba(255,255,255,0.06);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: var(--radius-2);
+  box-shadow: var(--shadow-1);
+}
+
+/* Utilities */
+h1,h2,h3{ letter-spacing:-.02em }
+.muted{ color: var(--muted); }
+
+/* Pills baseline (components will extend) */
+.pill{
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:10px 14px; border-radius:999px;
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.08);
+  color:var(--text-0);
+  text-decoration:none;
+  transition:.18s ease;
+}
+.pill:hover{ transform: translateY(-1px); }
+
+/* Buttons baseline (components will extend) */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:10px 14px; border-radius:12px; border:1px solid transparent;
+  background: linear-gradient(135deg, #FF7E5F, #FEB47B);
+  color:#1B1B1B; font-weight:600; transition:.16s ease;
+  box-shadow: 0 6px 18px rgba(255,126,95,.28);
+}
+.btn:active{ transform: translateY(1px); box-shadow: 0 3px 10px rgba(255,126,95,.24); }

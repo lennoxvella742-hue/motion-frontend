@@ -1,0 +1,10 @@
+.home-section{ margin-top: var(--space-6); }
+.nudge{
+  margin-top: var(--space-5);
+  background: linear-gradient(90deg, rgba(124,169,255,.18), rgba(157,214,255,.12));
+  border: 1px solid rgba(124,169,255,.28);
+  color: var(--text-0);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-2);
+  box-shadow: var(--shadow-1);
+}
